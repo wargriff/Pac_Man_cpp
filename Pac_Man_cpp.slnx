@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pac_Man_cpp.vcxproj" Id="cf6b59e7-59a3-4916-86d9-f3dc04f0b76e" />
+</Solution>

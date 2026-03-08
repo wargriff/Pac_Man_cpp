@@ -1,0 +1,567 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Resource Files\Blinky">
+      <UniqueIdentifier>{e52245fc-eb0c-4bf5-ad69-2426cae21047}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pinky">
+      <UniqueIdentifier>{2c2bff22-4689-4ba6-a32f-32327d1429c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pac-Man">
+      <UniqueIdentifier>{d76b175a-a766-4921-aa26-2061574e90f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Inky">
+      <UniqueIdentifier>{56fa573a-3354-4ec1-b943-d82de68f34ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Clyde">
+      <UniqueIdentifier>{0cfa31d7-1c13-4dc7-8756-de3c391b565b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pac-Man\up">
+      <UniqueIdentifier>{4e9e26dd-2e4c-4cf9-bb8b-52a5bd21d7e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pac-Man\down">
+      <UniqueIdentifier>{bcd6ed3c-bc9a-4892-a08e-042b8c04f7d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pac-Man\left">
+      <UniqueIdentifier>{0c2284f7-4d52-4add-a56c-7ff06df531eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pac-Man\right">
+      <UniqueIdentifier>{f5bf5ddb-f0f6-4ca5-a6a4-1fff56d1151e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Pac-Man\death">
+      <UniqueIdentifier>{a390eb82-e448-45f5-87f9-33b35803c04e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Inky\up">
+      <UniqueIdentifier>{dc21f3ac-675e-464f-9c8e-fa524cc28e85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Inky\down">
+      <UniqueIdentifier>{3a6edb02-bdb7-4f71-9c3d-8dda29a838db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Inky\left">
+      <UniqueIdentifier>{598efcb8-4be0-4819-94c9-eba3177083a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Inky\right">
+      <UniqueIdentifier>{e09a132c-7ecd-46ec-ba92-89a689627cda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\boss_01">
+      <UniqueIdentifier>{758a06c9-f591-4b50-8205-e2ce21c8a8f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\boss_02">
+      <UniqueIdentifier>{ccf158bf-8184-4951-8c30-f1b27d0ef4f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\audio">
+      <UniqueIdentifier>{81272d2d-8359-4df3-b00d-ace30f2d0df7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PacMan.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Ghost.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Game-Play.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Audio.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\sprites\Blinky\down\dawn_1.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\down\dawn_2.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\left\left_1.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\left\left_2.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\right\right_1.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\right\right_2.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\up\up_1.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Blinky\up\up_2.png">
+      <Filter>Resource Files\Blinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\dawn_1.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\dawn_2.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\left_1.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\left_2.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\right_1.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\right_2.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\up_1.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pinky\up_2.png">
+      <Filter>Resource Files\Pinky</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\up\up_1.png">
+      <Filter>Resource Files\Pac-Man\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\up\up_2.png">
+      <Filter>Resource Files\Pac-Man\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\up\up_3.png">
+      <Filter>Resource Files\Pac-Man\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\up\up_4.png">
+      <Filter>Resource Files\Pac-Man\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\right\right_1.png">
+      <Filter>Resource Files\Pac-Man\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\right\right_2.png">
+      <Filter>Resource Files\Pac-Man\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\right\right_3.png">
+      <Filter>Resource Files\Pac-Man\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\right\right_4.png">
+      <Filter>Resource Files\Pac-Man\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\left\left_1.png">
+      <Filter>Resource Files\Pac-Man\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\left\left_2.png">
+      <Filter>Resource Files\Pac-Man\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\left\left_3.png">
+      <Filter>Resource Files\Pac-Man\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\left\left_4.png">
+      <Filter>Resource Files\Pac-Man\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\down\down_1.png">
+      <Filter>Resource Files\Pac-Man\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\down\down_2.png">
+      <Filter>Resource Files\Pac-Man\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\down\down_3.png">
+      <Filter>Resource Files\Pac-Man\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\down\down_4.png">
+      <Filter>Resource Files\Pac-Man\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_1.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_2.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_3.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_4.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_5.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_6.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_7.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_8.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_9.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_10.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_11.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_12.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_13.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_14.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_15.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Pac-Man\death\death_16.png">
+      <Filter>Resource Files\Pac-Man\death</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\dawn_1.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\dawn_2.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\left_1.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\left_2.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\right_1.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\right_2.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\up_1.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Clyde\up_2.png">
+      <Filter>Resource Files\Clyde</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_01.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_02.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_03.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_04.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_05.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_06.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_07.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_08.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_09.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_10.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_11.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_12.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_13.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_14.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_15.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_16.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_17.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_18.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_19.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\up\up_20.png">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_01.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_02.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_03.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_04.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_05.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_06.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_07.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_08.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_09.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_10.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_11.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_12.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_13.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_14.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_15.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_16.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_17.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_18.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_19.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\down\down_20.png">
+      <Filter>Resource Files\Inky\down</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_01.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_02.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_03.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_04.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_05.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_06.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_07.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_08.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_09.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_10.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_11.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_12.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_13.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_14.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_15.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_16.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_17.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_18.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_19.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\left\left_20.png">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_01.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_02.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_03.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_04.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_05.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_06.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_07.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_08.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_09.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_10.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_11.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_12.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_13.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_14.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_15.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_16.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_17.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_18.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_19.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\Inky\right\right_20.png">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Image>
+    <Image Include="assets\sprites\boss_01\boss_1.png">
+      <Filter>Resource Files\boss_01</Filter>
+    </Image>
+    <Image Include="assets\sprites\boss_01\boss_2.png">
+      <Filter>Resource Files\boss_01</Filter>
+    </Image>
+    <Image Include="..\..\Pycharm_Project_v 3.12\Pac-Man\assets\sprites\boss_02\boss_1.png">
+      <Filter>Resource Files\boss_02</Filter>
+    </Image>
+    <Image Include="..\..\Pycharm_Project_v 3.12\Pac-Man\assets\sprites\boss_02\boss_2.png">
+      <Filter>Resource Files\boss_02</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="assets\sprites\Inky\up\conversion-report.txt">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Text>
+    <Text Include="assets\sprites\Inky\up\README.txt">
+      <Filter>Resource Files\Inky\up</Filter>
+    </Text>
+    <Text Include="assets\sprites\Inky\left\conversion-report.txt">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Text>
+    <Text Include="assets\sprites\Inky\left\README.txt">
+      <Filter>Resource Files\Inky\left</Filter>
+    </Text>
+    <Text Include="assets\sprites\Inky\right\conversion-report.txt">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Text>
+    <Text Include="assets\sprites\Inky\right\README.txt">
+      <Filter>Resource Files\Inky\right</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="assets\audio\pacman_beginning.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="assets\audio\pacman_chomp.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="assets\audio\pacman_death.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="assets\audio\pacman_eatfruit.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="assets\audio\pacman_eatghost.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="assets\audio\pacman_extrapac.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+    <Media Include="assets\audio\pacman_intermission.wav">
+      <Filter>Resource Files\audio</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PacMan.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Ghost.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Map.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Game-Play.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Audio.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{cf6b59e7-59a3-4916-86d9-f3dc04f0b76e}</ProjectGuid>
+    <RootNamespace>PacMancpp</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\src\SFML-3.0.2-windows-vc17-64-bit\SFML-3.0.2\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\src\SFML-3.0.2-windows-vc17-64-bit\SFML-3.0.2\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-d.lib;sfml-window-d.lib;sfml-system-d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>if exist "$(ProjectDir)resources" xcopy /E /Y /I "$(ProjectDir)resources" "$(OutDir)resources\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\src\SFML-3.0.2-windows-vc17-64-bit\SFML-3.0.2\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics.lib;sfml-window.lib;sfml-system.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Audio.cpp" />
+    <ClCompile Include="Game-Play.cpp" />
+    <ClCompile Include="Ghost.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="PacMan.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\Pycharm_Project_v 3.12\Pac-Man\assets\sprites\boss_02\boss_1.png" />
+    <Image Include="..\..\Pycharm_Project_v 3.12\Pac-Man\assets\sprites\boss_02\boss_2.png" />
+    <Image Include="assets\sprites\Blinky\down\dawn_1.png" />
+    <Image Include="assets\sprites\Blinky\down\dawn_2.png" />
+    <Image Include="assets\sprites\Blinky\left\left_1.png" />
+    <Image Include="assets\sprites\Blinky\left\left_2.png" />
+    <Image Include="assets\sprites\Blinky\right\right_1.png" />
+    <Image Include="assets\sprites\Blinky\right\right_2.png" />
+    <Image Include="assets\sprites\Blinky\up\up_1.png" />
+    <Image Include="assets\sprites\Blinky\up\up_2.png" />
+    <Image Include="assets\sprites\boss_01\boss_1.png" />
+    <Image Include="assets\sprites\boss_01\boss_2.png" />
+    <Image Include="assets\sprites\Clyde\dawn_1.png" />
+    <Image Include="assets\sprites\Clyde\dawn_2.png" />
+    <Image Include="assets\sprites\Clyde\left_1.png" />
+    <Image Include="assets\sprites\Clyde\left_2.png" />
+    <Image Include="assets\sprites\Clyde\right_1.png" />
+    <Image Include="assets\sprites\Clyde\right_2.png" />
+    <Image Include="assets\sprites\Clyde\up_1.png" />
+    <Image Include="assets\sprites\Clyde\up_2.png" />
+    <Image Include="assets\sprites\Inky\down\down_01.png" />
+    <Image Include="assets\sprites\Inky\down\down_02.png" />
+    <Image Include="assets\sprites\Inky\down\down_03.png" />
+    <Image Include="assets\sprites\Inky\down\down_04.png" />
+    <Image Include="assets\sprites\Inky\down\down_05.png" />
+    <Image Include="assets\sprites\Inky\down\down_06.png" />
+    <Image Include="assets\sprites\Inky\down\down_07.png" />
+    <Image Include="assets\sprites\Inky\down\down_08.png" />
+    <Image Include="assets\sprites\Inky\down\down_09.png" />
+    <Image Include="assets\sprites\Inky\down\down_10.png" />
+    <Image Include="assets\sprites\Inky\down\down_11.png" />
+    <Image Include="assets\sprites\Inky\down\down_12.png" />
+    <Image Include="assets\sprites\Inky\down\down_13.png" />
+    <Image Include="assets\sprites\Inky\down\down_14.png" />
+    <Image Include="assets\sprites\Inky\down\down_15.png" />
+    <Image Include="assets\sprites\Inky\down\down_16.png" />
+    <Image Include="assets\sprites\Inky\down\down_17.png" />
+    <Image Include="assets\sprites\Inky\down\down_18.png" />
+    <Image Include="assets\sprites\Inky\down\down_19.png" />
+    <Image Include="assets\sprites\Inky\down\down_20.png" />
+    <Image Include="assets\sprites\Inky\left\left_01.png" />
+    <Image Include="assets\sprites\Inky\left\left_02.png" />
+    <Image Include="assets\sprites\Inky\left\left_03.png" />
+    <Image Include="assets\sprites\Inky\left\left_04.png" />
+    <Image Include="assets\sprites\Inky\left\left_05.png" />
+    <Image Include="assets\sprites\Inky\left\left_06.png" />
+    <Image Include="assets\sprites\Inky\left\left_07.png" />
+    <Image Include="assets\sprites\Inky\left\left_08.png" />
+    <Image Include="assets\sprites\Inky\left\left_09.png" />
+    <Image Include="assets\sprites\Inky\left\left_10.png" />
+    <Image Include="assets\sprites\Inky\left\left_11.png" />
+    <Image Include="assets\sprites\Inky\left\left_12.png" />
+    <Image Include="assets\sprites\Inky\left\left_13.png" />
+    <Image Include="assets\sprites\Inky\left\left_14.png" />
+    <Image Include="assets\sprites\Inky\left\left_15.png" />
+    <Image Include="assets\sprites\Inky\left\left_16.png" />
+    <Image Include="assets\sprites\Inky\left\left_17.png" />
+    <Image Include="assets\sprites\Inky\left\left_18.png" />
+    <Image Include="assets\sprites\Inky\left\left_19.png" />
+    <Image Include="assets\sprites\Inky\left\left_20.png" />
+    <Image Include="assets\sprites\Inky\right\right_01.png" />
+    <Image Include="assets\sprites\Inky\right\right_02.png" />
+    <Image Include="assets\sprites\Inky\right\right_03.png" />
+    <Image Include="assets\sprites\Inky\right\right_04.png" />
+    <Image Include="assets\sprites\Inky\right\right_05.png" />
+    <Image Include="assets\sprites\Inky\right\right_06.png" />
+    <Image Include="assets\sprites\Inky\right\right_07.png" />
+    <Image Include="assets\sprites\Inky\right\right_08.png" />
+    <Image Include="assets\sprites\Inky\right\right_09.png" />
+    <Image Include="assets\sprites\Inky\right\right_10.png" />
+    <Image Include="assets\sprites\Inky\right\right_11.png" />
+    <Image Include="assets\sprites\Inky\right\right_12.png" />
+    <Image Include="assets\sprites\Inky\right\right_13.png" />
+    <Image Include="assets\sprites\Inky\right\right_14.png" />
+    <Image Include="assets\sprites\Inky\right\right_15.png" />
+    <Image Include="assets\sprites\Inky\right\right_16.png" />
+    <Image Include="assets\sprites\Inky\right\right_17.png" />
+    <Image Include="assets\sprites\Inky\right\right_18.png" />
+    <Image Include="assets\sprites\Inky\right\right_19.png" />
+    <Image Include="assets\sprites\Inky\right\right_20.png" />
+    <Image Include="assets\sprites\Inky\up\up_01.png" />
+    <Image Include="assets\sprites\Inky\up\up_02.png" />
+    <Image Include="assets\sprites\Inky\up\up_03.png" />
+    <Image Include="assets\sprites\Inky\up\up_04.png" />
+    <Image Include="assets\sprites\Inky\up\up_05.png" />
+    <Image Include="assets\sprites\Inky\up\up_06.png" />
+    <Image Include="assets\sprites\Inky\up\up_07.png" />
+    <Image Include="assets\sprites\Inky\up\up_08.png" />
+    <Image Include="assets\sprites\Inky\up\up_09.png" />
+    <Image Include="assets\sprites\Inky\up\up_10.png" />
+    <Image Include="assets\sprites\Inky\up\up_11.png" />
+    <Image Include="assets\sprites\Inky\up\up_12.png" />
+    <Image Include="assets\sprites\Inky\up\up_13.png" />
+    <Image Include="assets\sprites\Inky\up\up_14.png" />
+    <Image Include="assets\sprites\Inky\up\up_15.png" />
+    <Image Include="assets\sprites\Inky\up\up_16.png" />
+    <Image Include="assets\sprites\Inky\up\up_17.png" />
+    <Image Include="assets\sprites\Inky\up\up_18.png" />
+    <Image Include="assets\sprites\Inky\up\up_19.png" />
+    <Image Include="assets\sprites\Inky\up\up_20.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_1.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_10.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_11.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_12.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_13.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_14.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_15.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_16.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_2.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_3.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_4.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_5.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_6.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_7.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_8.png" />
+    <Image Include="assets\sprites\Pac-Man\death\death_9.png" />
+    <Image Include="assets\sprites\Pac-Man\down\down_1.png" />
+    <Image Include="assets\sprites\Pac-Man\down\down_2.png" />
+    <Image Include="assets\sprites\Pac-Man\down\down_3.png" />
+    <Image Include="assets\sprites\Pac-Man\down\down_4.png" />
+    <Image Include="assets\sprites\Pac-Man\left\left_1.png" />
+    <Image Include="assets\sprites\Pac-Man\left\left_2.png" />
+    <Image Include="assets\sprites\Pac-Man\left\left_3.png" />
+    <Image Include="assets\sprites\Pac-Man\left\left_4.png" />
+    <Image Include="assets\sprites\Pac-Man\right\right_1.png" />
+    <Image Include="assets\sprites\Pac-Man\right\right_2.png" />
+    <Image Include="assets\sprites\Pac-Man\right\right_3.png" />
+    <Image Include="assets\sprites\Pac-Man\right\right_4.png" />
+    <Image Include="assets\sprites\Pac-Man\up\up_1.png" />
+    <Image Include="assets\sprites\Pac-Man\up\up_2.png" />
+    <Image Include="assets\sprites\Pac-Man\up\up_3.png" />
+    <Image Include="assets\sprites\Pac-Man\up\up_4.png" />
+    <Image Include="assets\sprites\Pinky\dawn_1.png" />
+    <Image Include="assets\sprites\Pinky\dawn_2.png" />
+    <Image Include="assets\sprites\Pinky\left_1.png" />
+    <Image Include="assets\sprites\Pinky\left_2.png" />
+    <Image Include="assets\sprites\Pinky\right_1.png" />
+    <Image Include="assets\sprites\Pinky\right_2.png" />
+    <Image Include="assets\sprites\Pinky\up_1.png" />
+    <Image Include="assets\sprites\Pinky\up_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="assets\sprites\Inky\left\conversion-report.txt" />
+    <Text Include="assets\sprites\Inky\left\README.txt" />
+    <Text Include="assets\sprites\Inky\right\conversion-report.txt" />
+    <Text Include="assets\sprites\Inky\right\README.txt" />
+    <Text Include="assets\sprites\Inky\up\conversion-report.txt" />
+    <Text Include="assets\sprites\Inky\up\README.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="assets\audio\pacman_beginning.wav" />
+    <Media Include="assets\audio\pacman_chomp.wav" />
+    <Media Include="assets\audio\pacman_death.wav" />
+    <Media Include="assets\audio\pacman_eatfruit.wav" />
+    <Media Include="assets\audio\pacman_eatghost.wav" />
+    <Media Include="assets\audio\pacman_extrapac.wav" />
+    <Media Include="assets\audio\pacman_intermission.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Audio.h" />
+    <ClInclude Include="Game-Play.h" />
+    <ClInclude Include="Ghost.h" />
+    <ClInclude Include="Map.h" />
+    <ClInclude Include="PacMan.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
