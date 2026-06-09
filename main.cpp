@@ -1,14 +1,15 @@
 #include <iostream>
 #include <SFML/Graphics.hpp>
-#include "PacMan.h"
 #include <optional>
+
+#include "Game-Play.h"
 
 int main()
 {
-    sf::RenderWindow window(sf::VideoMode({ 800,600 }), "Pac-Man");
+    sf::RenderWindow window(sf::VideoMode({ 800, 600 }), "Pac-Man");
+    window.setFramerateLimit(60);
 
-    PacMan pac;
-
+    GamePlay game(window);
     sf::Clock clock;
 
     while (window.isOpen())
@@ -17,15 +18,18 @@ int main()
         {
             if (event->is<sf::Event::Closed>())
                 window.close();
+
+            if (event->is<sf::Event::KeyPressed>())
+            {
+                auto key = event->getIf<sf::Event::KeyPressed>();
+                if (key && key->code == sf::Keyboard::Key::R)
+                    game.handleRestart();
+            }
         }
 
-        float dt = clock.restart().asSeconds();
-
-        pac.update(dt);
-
-        window.clear();
-        pac.draw(window);
-        window.display();
+        const float dt = clock.restart().asSeconds();
+        game.update(dt);
+        game.draw();
     }
 
     return 0;
